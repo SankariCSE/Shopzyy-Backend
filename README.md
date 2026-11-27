@@ -44,3 +44,7 @@ The application runs at:
 ## Project Name
 
 Shopzyy – E-Commerce Backend
+
+## Frontend Repository
+
+[Shopzyy Frontend](https://github.com/SankariCSE/Shopzyy-Frontend)
